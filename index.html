@@ -1,0 +1,424 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SkillCircle | Learn, Share & Grow</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">S</div>
+
+                <div>
+                    <h2>SkillCircle</h2>
+                    <span>Learn together</span>
+                </div>
+            </div>
+
+            <p class="menu-label">WORKSPACE</p>
+
+            <nav class="navigation">
+
+                <button class="nav-item active" data-page="dashboard">
+                    <span>⌂</span> Dashboard
+                </button>
+
+                <button class="nav-item" data-page="discover">
+                    <span>⌕</span> Discover Skills
+                </button>
+
+                <button class="nav-item" data-page="matches">
+                    <span>♧</span> Smart Matches
+                </button>
+
+                <button class="nav-item" data-page="profile">
+                    <span>◉</span> My Profile
+                </button>
+
+                <button class="nav-item" data-page="requests">
+                    <span>⇄</span> Learning Requests
+                </button>
+
+                <button class="nav-item" data-page="progress">
+                    <span>▥</span> Progress Tracker
+                </button>
+
+                <button class="nav-item" data-page="roadmaps">
+                    <span>⌁</span> Learning Roadmaps
+                </button>
+
+                <button class="nav-item" data-page="accessibility">
+                    <span>♿</span> AccessiCheck
+                    <span class="unique-tag">Unique</span>
+                </button>
+
+            </nav>
+
+            <p class="menu-label settings-label">PREFERENCES</p>
+
+            <button class="nav-item" data-page="settings">
+                <span>⚙</span> Notifications & Settings
+            </button>
+
+            <!-- LOGGED-IN USER -->
+            <div class="sidebar-footer">
+
+                <div class="user-avatar">VK</div>
+
+                <div class="user-details">
+                    <strong id="logged-user-name">Student</strong>
+                    <small>Student Account</small>
+                </div>
+
+                <button id="logout-button">Logout</button>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- TOPBAR -->
+            <header class="topbar">
+
+                <div>
+                    <p class="breadcrumb">
+                        Workspace / <span id="current-page">Dashboard</span>
+                    </p>
+
+                    <h3 id="page-heading">Dashboard</h3>
+                </div>
+
+                <div class="topbar-actions">
+
+                    <button
+                        class="icon-button"
+                        id="theme-toggle"
+                        title="Toggle theme"
+                    >
+                        ☼
+                    </button>
+
+                    <button
+                        class="icon-button"
+                        id="notification-button"
+                        title="Notifications"
+                    >
+                        ♧
+                    </button>
+
+                    <div class="top-avatar">VK</div>
+
+                </div>
+
+            </header>
+
+
+            <!-- PAGE CONTENT -->
+            <section class="page-content" id="page-content">
+
+                <!-- DASHBOARD -->
+                <div class="welcome-section">
+
+                    <div>
+
+                        <p class="eyebrow">THURSDAY, NOVEMBER 19</p>
+
+                        <h1>
+                            Welcome back,
+                            <span id="welcome-user-name">Student</span>! 👋
+                        </h1>
+
+                        <p class="welcome-description">
+                            Ready to exchange knowledge and grow your skills today?
+                        </p>
+
+                    </div>
+
+                    <button class="primary-button" data-go="discover">
+                        Explore Skills →
+                    </button>
+
+                </div>
+
+
+                <!-- STATISTICS -->
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <div class="stat-icon purple">✦</div>
+                        <p>Skills Offered</p>
+                        <h2>06</h2>
+                        <small>Skills you can teach</small>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon blue">♧</div>
+                        <p>Learning Matches</p>
+                        <h2>12</h2>
+                        <small>Potential learning partners</small>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon green">✓</div>
+                        <p>Completed Sessions</p>
+                        <h2>08</h2>
+                        <small>Knowledge exchanged</small>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon orange">↗</div>
+                        <p>Learning Progress</p>
+                        <h2>72%</h2>
+                        <small>Overall progress</small>
+                    </div>
+
+                </div>
+
+
+                <!-- DASHBOARD GRID -->
+                <div class="dashboard-grid">
+
+                    <div class="content-card matches-card">
+
+                        <div class="card-heading">
+
+                            <div>
+                                <h3>Recommended Matches</h3>
+                                <p>Students whose skills complement yours</p>
+                            </div>
+
+                            <button class="text-button" data-go="matches">
+                                View all →
+                            </button>
+
+                        </div>
+
+
+                        <div class="student-list">
+
+                            <div class="student-item">
+
+                                <div class="student-avatar avatar-one">PS</div>
+
+                                <div class="student-info">
+                                    <strong>Priya Sharma</strong>
+                                    <small>Teaches UI/UX · Wants Java</small>
+                                </div>
+
+                                <span class="match-score">96% Match</span>
+
+                            </div>
+
+
+                            <div class="student-item">
+
+                                <div class="student-avatar avatar-two">AR</div>
+
+                                <div class="student-info">
+                                    <strong>Arjun Reddy</strong>
+                                    <small>Teaches Python · Wants SQL</small>
+                                </div>
+
+                                <span class="match-score">91% Match</span>
+
+                            </div>
+
+
+                            <div class="student-item">
+
+                                <div class="student-avatar avatar-three">SM</div>
+
+                                <div class="student-info">
+                                    <strong>Sneha Mehta</strong>
+                                    <small>Teaches SQL · Wants JavaScript</small>
+                                </div>
+
+                                <span class="match-score">88% Match</span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- DASHBOARD PROGRESS -->
+                    <div class="content-card progress-card">
+
+                        <div class="card-heading">
+
+                            <div>
+                                <h3>Learning Progress</h3>
+                                <p>Your current learning goals</p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="progress-item">
+
+                            <div class="progress-label">
+                                <strong>JavaScript</strong>
+                                <span>80%</span>
+                            </div>
+
+                            <div class="progress-track">
+                                <div
+                                    class="progress-fill purple-fill"
+                                    style="width:80%"
+                                ></div>
+                            </div>
+
+                        </div>
+
+
+                        <div class="progress-item">
+
+                            <div class="progress-label">
+                                <strong>UI/UX Design</strong>
+                                <span>55%</span>
+                            </div>
+
+                            <div class="progress-track">
+                                <div
+                                    class="progress-fill blue-fill"
+                                    style="width:55%"
+                                ></div>
+                            </div>
+
+                        </div>
+
+
+                        <div class="progress-item">
+
+                            <div class="progress-label">
+                                <strong>SQL</strong>
+                                <span>70%</span>
+                            </div>
+
+                            <div class="progress-track">
+                                <div
+                                    class="progress-fill green-fill"
+                                    style="width:70%"
+                                ></div>
+                            </div>
+
+                        </div>
+
+
+                        <button
+                            class="outline-button full-button"
+                            data-go="progress"
+                        >
+                            View Progress
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BOTTOM DASHBOARD CARDS -->
+                <div class="dashboard-grid bottom-grid">
+
+                    <div class="content-card">
+
+                        <div class="card-heading">
+
+                            <div>
+                                <h3>Upcoming Learning Sessions</h3>
+                                <p>Your scheduled exchanges</p>
+                            </div>
+
+                            <button class="text-button" data-go="requests">
+                                View all →
+                            </button>
+
+                        </div>
+
+
+                        <div class="session-item">
+
+                            <div class="date-box">
+                                <strong>21</strong>
+                                <small>NOV</small>
+                            </div>
+
+                            <div>
+                                <strong>JavaScript Basics</strong>
+                                <small>With Priya Sharma · 10:00 AM</small>
+                            </div>
+
+                        </div>
+
+
+                        <div class="session-item">
+
+                            <div class="date-box">
+                                <strong>23</strong>
+                                <small>NOV</small>
+                            </div>
+
+                            <div>
+                                <strong>SQL Fundamentals</strong>
+                                <small>With Arjun Reddy · 2:00 PM</small>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ROADMAP HIGHLIGHT -->
+                    <div class="content-card roadmap-highlight">
+
+                        <div class="roadmap-icon">✧</div>
+
+                        <p class="eyebrow">YOUR NEXT STEP</p>
+
+                        <h3>Build your learning roadmap</h3>
+
+                        <p>
+                            Turn your learning goals into a structured journey
+                            with achievable milestones.
+                        </p>
+
+                        <button class="primary-button" data-go="roadmaps">
+                            Create Roadmap →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer class="footer">
+                Made for learners, by learners.
+                <span>SkillCircle © 2026</span>
+            </footer>
+
+        </main>
+
+    </div>
+
+</body>
+</html>

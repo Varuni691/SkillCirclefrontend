@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Welcome to SkillCircle</title>
+
+    <link rel="stylesheet" href="css/auth.css">
+    <script src="js/auth.js" defer></script>
+</head>
+
+<body>
+
+    <main class="auth-container">
+
+        <!-- Left Side -->
+        <section class="auth-left">
+
+            <div class="auth-brand">
+                <div class="brand-icon">S</div>
+                <h2>SkillCircle</h2>
+            </div>
+
+            <div class="hero-content">
+
+                <span class="hero-tag">LEARN • SHARE • GROW</span>
+
+                <h1>Your skills have the power to connect people.</h1>
+
+                <p>
+                    Discover new skills, exchange knowledge,
+                    connect with learners and grow together.
+                </p>
+
+                <div class="hero-features">
+                    <div>✦ Discover learning partners</div>
+                    <div>✦ Exchange skills and knowledge</div>
+                    <div>✦ Track your learning journey</div>
+                </div>
+
+            </div>
+
+            <p class="left-footer">
+                Made for learners, by learners.
+            </p>
+
+        </section>
+
+
+        <!-- Right Side -->
+        <section class="auth-right">
+
+            <div class="auth-card">
+
+                <div class="mobile-brand">
+                    <div class="brand-icon">S</div>
+                    <h2>SkillCircle</h2>
+                </div>
+
+                <div class="auth-heading">
+                    <h2 id="form-title">Welcome back!</h2>
+                    <p id="form-description">
+                        Sign in to continue your learning journey.
+                    </p>
+                </div>
+
+
+                <!-- Form Toggle -->
+                <div class="auth-tabs">
+
+                    <button class="tab-button active" id="login-tab">
+                        Login
+                    </button>
+
+                    <button class="tab-button" id="signup-tab">
+                        Sign Up
+                    </button>
+
+                </div>
+
+
+                <!-- Login Form -->
+                <form id="login-form">
+
+                    <div class="form-group">
+                        <label for="login-email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="login-email"
+                            placeholder="Enter your email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="login-password">Password</label>
+
+                        <div class="password-field">
+                            <input
+                                type="password"
+                                id="login-password"
+                                placeholder="Enter your password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="show-password"
+                                data-target="login-password"
+                            >
+                                Show
+                            </button>
+                        </div>
+                    </div>
+
+                    <p class="form-message" id="login-message"></p>
+
+                    <button type="submit" class="auth-submit">
+                        Login to SkillCircle →
+                    </button>
+
+                    <p class="switch-text">
+                        Don't have an account?
+                        <button type="button" id="go-signup">
+                            Sign Up
+                        </button>
+                    </p>
+
+                </form>
+
+
+                <!-- Signup Form -->
+                <form id="signup-form" class="hidden">
+
+                    <div class="form-group">
+                        <label for="signup-name">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="signup-name"
+                            placeholder="Enter your full name"
+                            required
+                            minlength="2"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="signup-email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="signup-email"
+                            placeholder="Enter your email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="signup-password">Create Password</label>
+
+                        <div class="password-field">
+                            <input
+                                type="password"
+                                id="signup-password"
+                                placeholder="Minimum 6 characters"
+                                minlength="6"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="show-password"
+                                data-target="signup-password"
+                            >
+                                Show
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirm-password">Confirm Password</label>
+
+                        <input
+                            type="password"
+                            id="confirm-password"
+                            placeholder="Re-enter your password"
+                            required
+                        >
+                    </div>
+
+                    <p class="form-message" id="signup-message"></p>
+
+                    <button type="submit" class="auth-submit">
+                        Create Account →
+                    </button>
+
+                    <p class="switch-text">
+                        Already have an account?
+                        <button type="button" id="go-login">
+                            Login
+                        </button>
+                    </p>
+
+                </form>
+
+                <p class="auth-footer">
+                    By continuing, you agree to use SkillCircle
+                    responsibly and respectfully.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

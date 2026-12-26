@@ -1,0 +1,19 @@
+# VS Code
+.vscode/
+
+# IDE
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Environment files
+.env
+.env.*
+!.env.example
